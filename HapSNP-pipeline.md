@@ -1,0 +1,1 @@
+This is a pipeline for detecting SNPs and haplotypes using an approach based on sequence alignment.
